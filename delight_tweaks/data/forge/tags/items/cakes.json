@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {"id":"minecraft:cake","required":false},
+    {"id":"amendments:directional_cake","required":false},
+    {"id":"neapolitan:vanilla_cake","required":false},
+    {"id":"abnormals_delight:vanilla_cake_slice","required":false}
+  ]
+}
