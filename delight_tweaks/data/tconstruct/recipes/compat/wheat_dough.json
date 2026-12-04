@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": {
+    "item": "create:wheat_flour"
+  },
+  "cast_consumed": true,
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "create:dough"
+    }
+  ],
+  "cooling_time": 50,
+  "fluid": {
+    "amount": 250,
+    "tag": "mantle:water"
+  },
+  "result": "create:dough"
+}

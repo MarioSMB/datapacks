@@ -4,6 +4,19 @@
     {"id":"minecraft:cake","required":false},
     {"id":"amendments:directional_cake","required":false},
     {"id":"neapolitan:vanilla_cake","required":false},
-    {"id":"abnormals_delight:vanilla_cake_slice","required":false}
+    {"id":"abnormals_delight:vanilla_cake_slice","required":false},
+    {"id":"abnormals_delight:chocolate_cake_slice","required":false},
+    {"id":"abnormals_delight:strawberry_cake_slice","required":false},
+    {"id":"abnormals_delight:banana_cake_slice","required":false},
+    {"id":"abnormals_delight:mint_cake_slice","required":false},
+    {"id":"abnormals_delight:adzuki_cake_slice","required":false},
+    {"id":"farmersdelight:sweet_berry_cheesecake","required":false},
+    {"id":"farmersdelight:cake_slice","required":false},
+    {"id":"farmersdelight:sweet_berry_cheesecake_slice","required":false},
+    {"id":"farmersrespite:coffee_cake_slice","required":false},
+    {"id":"mynethersdelight:magma_cake_block","required":false},
+    {"id":"mynethersdelight:magma_cake_slice","required":false},
+    {"id":"species:birtday_cake","required":false},
+    {"id":"species:birtday_cake_slice","required":false}
   ]
 }

@@ -8,9 +8,9 @@
   "selector_weight": -20,
   "trades": [
     {
-      "offer": {"item": "tide:fishing_journal","count": 1},
+      "offer": {"item": "starcatcher:starcatcher_guide","count": 1},
       "request": {"item": "minecraft:emerald","count": 5},
-      "trade_id": "fisherman_sell_fishing_journal"
+      "trade_id": "fisherman_sell_starcatcher_guide"
     },
     {
       "offer": {"item": "minecraft:fishing_rod","count": 1},
@@ -18,19 +18,24 @@
       "trade_id": "fisherman_sell_fishing_rod"
     },
     {
-      "offer": {"item": "tide:bait","count": 4},
-      "request": {"item": "minecraft:emerald","count": 5},
-      "trade_id": "fisherman_sell_bait"
+      "offer": {"item": "starcatcher:starcatcher_rod","count": 1},
+      "request": {"item": "minecraft:emerald","count": 4},
+      "trade_id": "fisherman_sell_starcatcher_rod"
     },
     {
-      "offer": {"item": "tide:fish_satchel","count": 1},
-      "request": {"item": "minecraft:emerald","count": 24},
-      "trade_id": "fisherman_sell_fish_satchel"
+      "offer": {"item": "starcatcher:tackle_box_cyan","count": 1},
+      "request": {"item": "minecraft:emerald","count": 10},
+      "trade_id": "fisherman_sell_tackle_box_cyan"
     },
     {
-      "offer": {"item": "tide:lunar_calendar","count": 1},
-      "request": {"item": "minecraft:emerald","count": 16},
-      "trade_id": "fisherman_sell_lunar_calendar"
+      "offer": {"item": "starcatcher:targeted_bait","count": 8},
+      "request": {"item": "minecraft:emerald","count": 2},
+      "trade_id": "fisherman_sell_targeted_bait"
+    },
+    {
+      "offer": {"item": "starcatcher:fish_radar","count": 1},
+      "request": {"item": "minecraft:emerald","count": 23},
+      "trade_id": "fisherman_sell_fish_radar"
     }
   ],
   "random_sets ": []
