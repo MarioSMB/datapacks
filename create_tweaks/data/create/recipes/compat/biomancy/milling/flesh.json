@@ -9,20 +9,15 @@
       "modid": "biomancy"
     }
   ],
-  "type": "create:crushing",
+  "type": "create:milling",
   "ingredients": [
     {
       "item": "biomancy:flesh"
     }
   ],
-  "processingTime": 150,
+  "processingTime": 200,
   "results": [
     {
-      "count": 3,
-      "item": "biomancy:flesh_bits"
-    },
-    {
-      "chance": 0.5,
       "item": "biomancy:flesh_bits"
     }
   ]
